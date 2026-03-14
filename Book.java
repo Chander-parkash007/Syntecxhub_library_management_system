@@ -1,9 +1,9 @@
 
 public class Book {
 
-    int id;
-    String name;
-    String author;
+    private int id;
+    private String name;
+    private String author;
 
     public Book(int id, String name, String author) {
         this.id = id;
@@ -11,7 +11,24 @@ public class Book {
         this.author = author;
     }
 
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getAuthor() {
+        return author;
+    }
+
+    public String toFileString() {
+        return id + "," + name + "," + author;
+    }
+
+    @Override
     public String toString() {
-        return id + " " + name + " " + author;
+        return "ID: " + id + " | Name: " + name + " | Author: " + author;
     }
 }
